@@ -13,12 +13,12 @@ services:
       MONIKER: "xrplevm-a"
       CHAIN_NAME: "xrplevm-a"
     labels:
-      io.xrplevm-module.chain-config-hash: "154a6bf8c69e28b1dbc4a304beefdf3961811d3dac040964413c4c467bb06aa8"
+      io.xrplevm-module.chain-config-hash: "3ea3a77d8522499ad71b7238f97fe0e4b1625464e1f2e38dc2c98fd16dd282d3"
       io.xrplevm-module.chain-identity-hash: "5a2575ce899826d209662c63cadd50ca5d943e9a46850c9a091e9db8a4a53482"
     ports:
       - "26657:26657"
       - "1317:1317"
-      - "9090:9090"
+      - "9091:9090"
       - "8545:8545"
       - "8546:8546"
     networks:

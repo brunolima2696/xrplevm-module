@@ -9,7 +9,7 @@
       "ports": {
         "rpc": 26657,
         "rest": 1317,
-        "grpc": 9090,
+        "grpc": 9091,
         "evm_rpc": 8545,
         "evm_ws": 8546
       }
